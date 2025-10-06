@@ -1,19 +1,6 @@
 {
-  "name": "mollsoft/laravel-tron-module",
-  "description": "Laravel Tron Module",
-  "homepage": "https://github.com/mollsoft/laravel-tron-module",
-  "license": "MIT",
-  "authors": [
-    {
-      "name": "MollSoft",
-      "email": "info@mollsoft.com"
-    }
-  ],
-  "keywords": [
-    "mollsoft",
-    "laravel",
-    "tron"
-  ],
+  "name": "convy/laravel-tron-module",
+  "description": "Convy Tron Module",
   "require": {
     "php": ">=8.1",
     "ext-gmp": "*",
