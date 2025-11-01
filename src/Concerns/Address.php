@@ -2,7 +2,7 @@
 
 namespace Mollsoft\LaravelTronModule\Concerns;
 
-use BIP\BIP44;
+use Mollsoft\LaravelTronModule\Support\BIP44\BIP44;
 use Mollsoft\LaravelTronModule\Api\Helpers\AddressHelper;
 use Mollsoft\LaravelTronModule\Enums\TronModel;
 use Mollsoft\LaravelTronModule\Facades\Tron;

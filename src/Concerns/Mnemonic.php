@@ -2,15 +2,15 @@
 
 namespace Mollsoft\LaravelTronModule\Concerns;
 
-use FurqanSiddiqui\BIP39\BIP39;
-use FurqanSiddiqui\BIP39\Language\English;
+use Mollsoft\LaravelTronModule\Support\BIP39\BIP39;
+use Mollsoft\LaravelTronModule\Support\BIP39\WordList;
 
 trait Mnemonic
 {
     public function mnemonicGenerate(int $wordCount = 15): array
     {
         $mnemonic = BIP39::fromRandom(
-            wordList: English::getInstance(),
+            wordList: WordList::getInstance(),
             wordCount: $wordCount
         );
 
@@ -26,7 +26,7 @@ trait Mnemonic
         try {
             BIP39::fromWords(
                 words: $mnemonic,
-                wordList: English::getInstance()
+                wordList: WordList::getInstance()
             );
         } catch (\Exception) {
             return false;
@@ -43,7 +43,7 @@ trait Mnemonic
 
         $mnemonic = BIP39::fromWords(
             words: $mnemonic,
-            wordList: English::getInstance()
+            wordList: WordList::getInstance()
         );
 
         return bin2hex($mnemonic->generateSeed((string)$passphrase));
